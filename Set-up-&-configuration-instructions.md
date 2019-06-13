@@ -24,7 +24,7 @@ The server connection between AEM and the SFCC Sandbox needs to be configured. M
 * Configure "SFCC Client" to set instance endpoint and SSL protocol, the endpoint must contain the SFCC instance hostname only, not protocol, etc.
 * SSL must be TSLv1.1 or higher
 
-![Setup](/wiki/images/setup1.png)
+![Setup](../wiki/images/setup1.png)
 
 * Configure "Demandware TransportHandler Plugin for WebDAV"
 * Set the WebDAV user and password
