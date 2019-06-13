@@ -1,4 +1,4 @@
-## Overview
+## AEM Salesforce Commerce integrations setup instructions
 This section will cover how to successfully set up and configure the AEM integration with a SFCC Sandbox
 
 ### Requirements
