@@ -5,7 +5,7 @@ This section will cover how to successfully set up and configure the AEM integra
 * AEM 6.4 instance
 * SFCC Instance
 
-_Please be careful for all steps containing SFCC user id's and passwords. If a wrong password is used (especially for the sandbox admin user) the account get locked on SFCC and needs to be unlocked first!_
+_Please be careful with all steps containing SFCC user id's and passwords. If a wrong password is used (especially for the sandbox admin user) the account gets locked on SFCC and needs to be unlocked first!_
 
 ## Installation & Initial Configuration Steps
 
@@ -21,22 +21,22 @@ The server connection between AEM and the SFCC Sandbox needs to be configured. M
 ### Connect AEM with SFCC instance
 
 * To configure the SFCC sandbox endpoint go to Felix OSGI console (http://localhost:4502/system/console/configMgr)
-* Configure "SFCC Client" to set instance endpoint and SSL protocol, the endpoint must contain the SFCC instance hostname only, not protocol etc.
+* Configure "SFCC Client" to set instance endpoint and SSL protocol, the endpoint must contain the SFCC instance hostname only, not protocol, etc.
 * SSL must be TSLv1.1 or higher
 
 Screen Shot 2016-02-16 at 15.11.27.png
 * Configure "Demandware TransportHandler Plugin for WebDAV"
 * Set the WebDAV user and password
 
-Screen Shot 2016-02-16 at 15.11.17.png 
+![../images/setup1.png](Setup)
 
 ### Configure content replication
-* Go to: http://localhost:4502/etc/replication/agents.author/demandware.html
+* Go to http://localhost:4502/etc/replication/agents.author/demandware.html
 * Check if the replication agent is enabled.
 * The replication agent is configured to info log level by default. If something doesn't work or you need more information, you can switch to debug log level.
 
 ### Configure OAuth
-The OAuth client is configured to work with a SFCC developer sandbox instance using default credentials. For staging and productions systems the OAuth clients needs to be configured with appropriate client id & password.
+The OAuth client is configured to work with a SFCC developer sandbox instance using default credentials. For staging and productions systems the OAuth clients need to be configured with appropriate client id & password.
 
 * Go to http://localhost:4502/system/console/configMgr
 * Configure the "Demandware Access Token Provider" (For SFCC developer sandbox usage the values should be fine, for other instances provide your client id and password.)
