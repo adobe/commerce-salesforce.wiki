@@ -72,3 +72,47 @@ Asset:
 ### Common
 SFCC Client, SFCC Access Token provider & WebDAV credentials > see [installation instructions](../set-up-&-configuration-instructions)
 Most of the OSGI services are already pre-configured to work with the SFCC SiteGenesis storefront. These configurations must be adapted to the project needs.
+
+### Component Preview 
+Configure the preview service endpoints of the SFCC instance and the Velocity rendering template to be used.
+
+<screenshot>
+
+## Replication ContentBuilder & plugins
+### ContentBuilder Plugin for Page > Content Asset transformation
+This ContentBuilder plugin is responsible for the Page > Content Asset transformation and the mapping of page properties to content asset attributes. It does not render the body content, that is handled by a separate plugin.
+The plugin will only be triggered for configured resource types which are on the supported list and not on the ignored list.
+To customize the page property mapping change the config for "Page attribute mapping". The format consist off three parts: <JCR property name>;<SFCC attribute name>;<type>
+* JCR property name = property name of the AEM page
+* SFCC attribute name = attribute name of the content asset, this must match the technical attribute name used by OC API
+* type (optional) = type of the multi-value attribute use "i18n" for translated attributes and "site" for site-specific attributes, all other types are ignored
+
+<screenshot>
+
+### ContentBuilder Plugin for Page parsys > Content Asset body transformation
+This ContentBuilder plugin rendered the AEM page parsys into Velocity & HTML markup stored in the c_body of the content asset. The plugin will only be triggered for configured resource types which are on the supported list and not on the ignored list.
+
+<screenshot>
+
+### ContentBuilder Plugin for DAM Asset > static file asset transformation
+ContentBuilder plugin for exporting AEM DAM assets to static files on the SFCC WebDAV share.
+
+<screenshot>
+
+### ContentBuilder Plugin for Page > Velocity rendering template transformation
+Plugin to transform and render AEM pages of the configured resource type to Velocity template files uses for page rendering at SFCC.
+
+<screenshot>
+
+### ContentBuilder Plugin for Page > Content Slot Configuration transformation
+Plugin to transform and render AEM pages using a content slot config template of the configured resource type to Content Slot Configuration within SFCC.
+
+<screenshot>
+
+## Replication TransportHandler & plugins
+### TransportHandler Plugin Content Assets
+TransportHandler plugin to deliver content assets JSON data via OCAPI.
+### TransportHandler Plugin Content Assets Folder
+TransportHandler plugin to associate content assets to selected content folders via OCAPI.
+### TransportHandler Plugin for WebDAV
+TransportHandler plugin to deliver static assets, template files etc. to a WebDAV share.
