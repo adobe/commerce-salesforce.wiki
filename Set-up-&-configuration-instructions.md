@@ -29,7 +29,7 @@ The server connection between AEM and the SFCC Sandbox needs to be configured. M
 * Configure "Demandware TransportHandler Plugin for WebDAV"
 * Set the WebDAV user and password
 
-![Setup](../images/setup2.png)
+![Setup](../wiki/images/setup2.png)
 
 ### Configure content replication
 * Go to http://localhost:4502/etc/replication/agents.author/demandware.html
@@ -50,4 +50,4 @@ The following wizard is part of the optional sample package. It is provided as i
 * Click in "Initialize"
 * Login to SFCC WebDAV folder and check for published template files
 
-![Folder](../images/webdav.png)
+![Folder](../wiki/images/webdav.png)
