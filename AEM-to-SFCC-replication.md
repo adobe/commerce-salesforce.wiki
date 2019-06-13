@@ -76,7 +76,7 @@ Most of the OSGI services are already pre-configured to work with the SFCC SiteG
 ### Component Preview 
 Configure the preview service endpoints of the SFCC instance and the Velocity rendering template to be used.
 
-<screenshot>
+![Preview](../wiki/images/preview.png)
 
 ## Replication ContentBuilder & plugins
 ### ContentBuilder Plugin for Page > Content Asset transformation
@@ -87,27 +87,27 @@ To customize the page property mapping change the config for "Page attribute map
 * SFCC attribute name = attribute name of the content asset, this must match the technical attribute name used by OC API
 * type (optional) = type of the multi-value attribute use "i18n" for translated attributes and "site" for site-specific attributes, all other types are ignored
 
-<screenshot>
+![Preview](../wiki/images/content-builder-contentasset.png)
 
 ### ContentBuilder Plugin for Page parsys > Content Asset body transformation
 This ContentBuilder plugin rendered the AEM page parsys into Velocity & HTML markup stored in the c_body of the content asset. The plugin will only be triggered for configured resource types which are on the supported list and not on the ignored list.
 
-<screenshot>
+![Preview](../wiki/images/content-builder-parsys.png)
 
 ### ContentBuilder Plugin for DAM Asset > static file asset transformation
 ContentBuilder plugin for exporting AEM DAM assets to static files on the SFCC WebDAV share.
 
-<screenshot>
+![Preview](../wiki/images/content-builder-asset.png)
 
 ### ContentBuilder Plugin for Page > Velocity rendering template transformation
 Plugin to transform and render AEM pages of the configured resource type to Velocity template files uses for page rendering at SFCC.
 
-<screenshot>
+![Preview](../wiki/images/content-builder-template.png)
 
 ### ContentBuilder Plugin for Page > Content Slot Configuration transformation
 Plugin to transform and render AEM pages using a content slot config template of the configured resource type to Content Slot Configuration within SFCC.
 
-<screenshot>
+![Preview](../wiki/images/content-builder-contentslot.png)
 
 ## Replication TransportHandler & plugins
 ### TransportHandler Plugin Content Assets
