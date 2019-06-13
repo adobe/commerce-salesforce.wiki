@@ -15,7 +15,7 @@ The publishing process of AEM content (pages, assets or content slot configurati
    2. calls appropriate plugin based on the API type (OCAPI or WebDAV)
    3. plugin pushes the serialized content based SFCC sandbox
 
-<diagram>
+![Replication](../wiki/images/replication-process.png)
 
 ### Pluggable architecture of the SFCC ContentBuilder
 To be flexible in the way how the AEM content resources like different page types, DAM assets etc. are published to SFCC the SFCC ContentBuilder will leverage a plugin architecture to delegate the content building steps. The ContentBuilder uses a JSON document to manage the AEM resource to be serialized and published. The ContentBuilder itself only creates the body of that JSON document but does not serialze any content, this is delegated to the appropriate plugins.
