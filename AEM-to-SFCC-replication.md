@@ -47,7 +47,8 @@ Content:
       "name": {"de-DE": "Damen Landing Page"},
       "c_body": {"de-DE": "\n\n    \n    \n    \n    <div class=\"category-slot parbase\">$include.slot('cat-landing-slotbanner','category', $ProductSearchResult.category, 'Large Category Landing Banner')\n<\/div>\n\n\n    <div class=\"parsys-column cq-colctrl-lt1\">\n        <div class=\"parsys_column cq-colctrl-lt1-c0\">\n            \n            <div class=\"parbase placeholder search-navigation\">$include.searchNavigation($pdict)\n<\/div>\n\n        <\/div>\n    \n        <div class=\"parsys_column cq-colctrl-lt1-c1\">\n            \n            <div class=\"category-slot parbase\">$include.slot('cat-landing-slotbottom2','category', $ProductSearchResult.category, 'Large Category Landing Banner')\n<\/div>\n\n        \n            \n            <div class=\"category-slot parbase\">$include.slot('cat-landing-slotbottom','category', $ProductSearchResult.category, 'Large Category Landing Banner')\n<\/div>\n\n        <\/div>\n    <\/div>\n    <div style=\"clear:both\"><\/div>\n    \n    \n\n"}
       }
-   }```
+   }
+```
 
 Asset:
 ```{
@@ -64,7 +65,8 @@ Asset:
       "base64": true,
       "data": "/9j/4AAQSkZJRgABAgA ... 6fJHZUipOnFrTX8j//2Q==\r\n"
       }
-   }```
+   }
+```
 
 ## Configuration
 ### Common
