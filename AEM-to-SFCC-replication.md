@@ -48,3 +48,25 @@ Content:
       "c_body": {"de-DE": "\n\n    \n    \n    \n    <div class=\"category-slot parbase\">$include.slot('cat-landing-slotbanner','category', $ProductSearchResult.category, 'Large Category Landing Banner')\n<\/div>\n\n\n    <div class=\"parsys-column cq-colctrl-lt1\">\n        <div class=\"parsys_column cq-colctrl-lt1-c0\">\n            \n            <div class=\"parbase placeholder search-navigation\">$include.searchNavigation($pdict)\n<\/div>\n\n        <\/div>\n    \n        <div class=\"parsys_column cq-colctrl-lt1-c1\">\n            \n            <div class=\"category-slot parbase\">$include.slot('cat-landing-slotbottom2','category', $ProductSearchResult.category, 'Large Category Landing Banner')\n<\/div>\n\n        \n            \n            <div class=\"category-slot parbase\">$include.slot('cat-landing-slotbottom','category', $ProductSearchResult.category, 'Large Category Landing Banner')\n<\/div>\n\n        <\/div>\n    <\/div>\n    <div style=\"clear:both\"><\/div>\n    \n    \n\n"}
       }
    }```
+
+Asset:
+```{
+   "api-type": "webdav",
+   "content-type": "static-asset",
+   "webdav-endpoint": "/on/SFCC.servlet/webdav/Sites/Libraries/{library_id}/{scope}",
+   "library_id": "SiteGenesisSharedLibrary",
+   "scope": "default",
+   "id": "asset.jpg",
+   "path": "/content/dam/dwre/asset.jpg",
+   "payload": {
+      "size": 19720,
+      "mimetype": "image/jpeg",
+      "base64": true,
+      "data": "/9j/4AAQSkZJRgABAgA ... 6fJHZUipOnFrTX8j//2Q==\r\n"
+      }
+   }```
+
+## Configuration
+### Common
+SFCC Client, SFCC Access Token provider & WebDAV credentials > see [installation instructions](../set-up-&-configuration-instructions)
+Most of the OSGI services are already pre-configured to work with the SFCC SiteGenesis storefront. These configurations must be adapted to the project needs.
