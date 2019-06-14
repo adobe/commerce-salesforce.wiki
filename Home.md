@@ -1,4 +1,4 @@
-### AEM Salesforce Commerce Cloud Integration
+### AEM - Salesforce Commerce Cloud Integration
 
 This wiki provides instructions to help you setup the integration between AEM and Salesforce Commerce Cloud. Please read the [README](https://github.com/adobe/commerce-salesforce/blob/master/README.md) for more information regarding this project.
 
