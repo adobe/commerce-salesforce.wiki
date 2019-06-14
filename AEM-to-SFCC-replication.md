@@ -70,7 +70,7 @@ Asset:
 
 ## Configuration
 ### Common
-SFCC Client, SFCC Access Token provider & WebDAV credentials > see [installation instructions](../set-up-&-configuration-instructions)
+SFCC Client, SFCC Access Token provider & WebDAV credentials > see [installation instructions](../wiki/Set-up-&-configuration-instructions)
 Most of the OSGI services are already pre-configured to work with the SFCC SiteGenesis storefront. These configurations must be adapted to the project needs.
 
 ### Component Preview 
