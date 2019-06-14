@@ -43,11 +43,11 @@ The OAuth client is configured to work with a SFCC developer sandbox instance us
 * Configure the "Demandware Access Token Provider" (For SFCC developer sandbox usage the values should be fine, for other instances provide your client id and password.)
 
 ### Initial template provisioning 
-The following wizard is part of the optional sample package. It is provided as is as part of the demo content package to help with quickly setting up the SiteGenesis demo pages.
+The following wizard is part of the optional sample package. It is provided as part of the demo content package to help set up the SiteGenesis demo pages.
 
 * Go to http://localhost:4502/etc/demandware/init.html
 * Click "Edit" and verify the correct username & password!
-* Click in "Initialize"
+* Click on "Initialize"
 * Login to SFCC WebDAV folder and check for published template files
 
 ![Folder](../wiki/images/webdav.png)
