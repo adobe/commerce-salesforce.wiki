@@ -4,7 +4,7 @@ This document describes the configuration & customizing possibilities of content
 
 ### Content Publish Process
 The publishing process of AEM content (pages, assets or content slot configurations) to SFCC operates as follows:
-1. Author published a page / asset in AEM, this can be direct, via activate later or via a custom workflow
+1. Author publishes a page / asset in AEM; this can be direct, via activate later or via a custom workflow
 2. Configured SFCC replication agent calls the SFCC ContentBuilder implementation
 3. Demandware ContentBuilder
    1. calls one (or multiple) plugins (see below) to prepare the content to be exported
@@ -18,8 +18,8 @@ The publishing process of AEM content (pages, assets or content slot configurati
 ![Replication](../wiki/images/replication-process.png)
 
 ### Pluggable architecture of the SFCC ContentBuilder
-To be flexible in the way how the AEM content resources like different page types, DAM assets etc. are published to SFCC the SFCC ContentBuilder will leverage a plugin architecture to delegate the content building steps. The ContentBuilder uses a JSON document to manage the AEM resource to be serialized and published. The ContentBuilder itself only creates the body of that JSON document but does not serialze any content, this is delegated to the appropriate plugins.
-Plugins can be mapped to content resources by a) Sling resource type and/or b) content path and they need to provide a service ranking. Based on resource type and resource path the SFCC ContentBuilder will call all matching plugins by their service ranking. Each plugin will add (add & map page properties, render components to Velocity markup, etc) information to the JSON document. If multiple plugins add the same data to the JSON document the last wins.
+To provide flexibility in publishing different AEM content resources like different page types, DAM assets etc. to SFCC, the SFCC ContentBuilder leverages a plugin architecture to delegate the content building steps. The ContentBuilder uses a JSON document to manage the AEM resource to be serialized and published. The ContentBuilder itself only creates the body of that JSON document but does not serialze any content; this is delegated to the appropriate plugins.
+Plugins can be mapped to content resources by a) Sling resource type and/or b) content path and they need to provide a service ranking. Based on the resource type and the resource path the SFCC ContentBuilder will call all matching plugins by their service ranking. Each plugin will add (add & map page properties, render components to Velocity markup, etc) information to the JSON document. If multiple plugins add the same data to the JSON document the last wins.
 
 The JSON document must contain the following minimum attributes:
 * id: the id of the document - translates into the id of the artefact created at SFCC
@@ -80,9 +80,9 @@ Configure the preview service endpoints of the SFCC instance and the Velocity re
 
 ## Replication ContentBuilder & plugins
 ### ContentBuilder Plugin for Page > Content Asset transformation
-This ContentBuilder plugin is responsible for the Page > Content Asset transformation and the mapping of page properties to content asset attributes. It does not render the body content, that is handled by a separate plugin.
+This ContentBuilder plugin is responsible for the Page > Content Asset transformation and the mapping of page properties to content asset attributes. It does not render the body content. That is handled by a separate plugin.
 The plugin will only be triggered for configured resource types which are on the supported list and not on the ignored list.
-To customize the page property mapping change the config for "Page attribute mapping". The format consist off three parts: <JCR property name>;<SFCC attribute name>;<type>
+To customize the page property mapping, change the config for "Page attribute mapping". The format consists off three parts: <JCR property name>;<SFCC attribute name>;<type>
 * JCR property name = property name of the AEM page
 * SFCC attribute name = attribute name of the content asset, this must match the technical attribute name used by OC API
 * type (optional) = type of the multi-value attribute use "i18n" for translated attributes and "site" for site-specific attributes, all other types are ignored
@@ -90,7 +90,7 @@ To customize the page property mapping change the config for "Page attribute map
 ![Preview](../wiki/images/content-builder-contentasset.png)
 
 ### ContentBuilder Plugin for Page parsys > Content Asset body transformation
-This ContentBuilder plugin rendered the AEM page parsys into Velocity & HTML markup stored in the c_body of the content asset. The plugin will only be triggered for configured resource types which are on the supported list and not on the ignored list.
+This ContentBuilder plugin renders the AEM page parsys into Velocity & HTML markup stored in the c_body of the content asset. The plugin will only be triggered for configured resource types which are on the supported list and not on the ignored list.
 
 ![Preview](../wiki/images/content-builder-parsys.png)
 
