@@ -3,7 +3,7 @@
 ## Information Architecture / Page Structure
 The following diagram shows the site reference structure within AEM for a typical AEM / SFCC setup.
 
-<image>
+![Site Structure](../wiki/images/AEM Demandware site reference structure.png)
 
 The global sites (Site A, Site B) and the root pages for Templates, Pages & Content Slots are not intended to be published. They are containers to manages global properties like language & region settings, default values for templates to be used, status flag for searchable, online, etc.. These properties are inherited to all child pages but can be overwritten on individual child pages if needed.
 
@@ -30,3 +30,6 @@ There are two different approaches to mapping the AEM site structure for use wit
 1. multiple sides use a shared library (first diagram) 
 1. multiple sides use separated libraries (second diagram)
 The decision which approach is used is up to the project and not directly related to AEM. Both approaches are supported by the AEM / SFCC integration and the connector must be aware of it. 
+
+![Replication](../wiki/images/Mapping to Demandware with Shared Library.png)
+![Replication](../wiki/images/Mapping to Demandware with separated libraries.png)
