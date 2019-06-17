@@ -20,7 +20,9 @@ All AEM MSM rollout functions can be used to transfer content from the blueprint
 
 |                                   AEM                                  |   |                                      SFCC                                      |   |   |
 |:----------------------------------------------------------------------:|---|:------------------------------------------------------------------------------:|---|---|
-| Content Pages - page properties - parsys (rendered as Velocity markup) |   | Content Asset - content asset attributes - body attribute of the content asset |   |   |
+| Content Pages
+- page properties
+- parsys (rendered as Velocity markup) |   | Content Asset - content asset attributes - body attribute of the content asset |   |   |
 |                                                                        |   |                                                                                |   |   |
 |                                                                        |   |                                                                                |   |   |
 
