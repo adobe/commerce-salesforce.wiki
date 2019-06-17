@@ -3,7 +3,7 @@
 AEM Assets can push DAM assets to multiple SFCC libraries on WebDAV.
 
 ## Solution & Configuration
-The AEM Connector for SFCC supports a 1:1 relation where one DAM asset gets pushed to one WebDAV library. This functionality is based on folders within the DAM. One DAM asset within a AEM Assests folder (or subfolder) will be exported to one SFCC asset library on WebDAV. If an asset should be used at several SFCC sites we recommend to use a shared WebDAV library. If that approach is not possible multiple DAM folders can be used within AEM which are mapped to dedicated WebDAV libraries.
+The AEM Connector for SFCC supports a 1:1 relation where one DAM asset gets pushed to one WebDAV library. This functionality is based on folders within the DAM. One asset within a AEM Assets folder (or subfolder) will be exported to one SFCC asset library on WebDAV. If an asset should be used at several SFCC sites we recommend to use a shared WebDAV library. If that approach is not possible multiple DAM folders can be used within AEM which are mapped to dedicated WebDAV libraries.
 
 A "library-folder" is configured with the correct mapping for the SFCC library to be exported to. This config is inherited and used for all assets in that folder or in subfolders of that folder.
 ```
