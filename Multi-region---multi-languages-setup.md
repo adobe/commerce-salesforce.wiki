@@ -31,5 +31,5 @@ There are two different approaches to mapping the AEM site structure for use wit
 1. multiple sides use separated libraries (second diagram)
 The decision which approach is used is up to the project and not directly related to AEM. Both approaches are supported by the AEM / SFCC integration and the connector must be aware of it. 
 
-![Replication](../wiki/images/Mapping%20to%20Demandware%20with%20Shared%20Library.png.png)
-![Replication](../wiki/images/Mapping%20to%20Demandware%20with%20separated%20libraries.png.png)
+![Replication](../wiki/images/Mapping%20to%20Demandware%20with%20Shared%20Library.png)
+![Replication](../wiki/images/Mapping%20to%20Demandware%20with%20separated%20libraries.png)
