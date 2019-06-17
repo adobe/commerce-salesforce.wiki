@@ -14,7 +14,7 @@ A "library-folder" is configured with the correct mapping for the SFCC library t
 The property `dwreLibrary` can be set at any folder level in the `jcr:content` node of the folder. See Sample Config. There is no user interface for setting the folder property, CRXDE should be used here.
 If no `dwreLibrary property can found during the replication of an asset the default library (configured at the OSGI service) is used as a fallback option.
 
-![Library Config](../wiki/images/asset-library.png)
+![Library Config](../wiki/images/assets-library.png)
 
 ## Customisation & Extension
 For your special use-cases the suggestion is to build the functionality by creating a special rollout configuration for live copies. If a live copy gets created, the rollout config can duplicate the assets (via custom MSM live action) and update the asset references on the page. If the original page gets modified, the rollout config works the same way. Publishing a page will now work with the out-of-the-box and an easy to understand 1:1 folder mapping.
