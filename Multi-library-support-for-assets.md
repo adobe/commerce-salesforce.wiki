@@ -8,7 +8,8 @@ The AEM Connector for SFCC supports a 1:1 relation where one DAM asset gets push
 
 A "library-folder" is configured with the correct mapping for the SFCC library to be exported to. This config is inherited and used for all assets in that folder or in subfolders of that folder.
 ```
-{"jcr:primaryType": "sling:OrderedFolder","jcr:content": {"jcr:primaryType": "nt:unstructured","jcr:title": "Demandware","dwreLibrary": "SiteGenesisSharedLibrary"}}```
+{"jcr:primaryType": "sling:OrderedFolder","jcr:content": {"jcr:primaryType": "nt:unstructured","jcr:title": "Demandware","dwreLibrary": "SiteGenesisSharedLibrary"}}
+```
 
 The property `dwreLibrary` can be set at any folder level in the `jcr:content` node of the folder. See Sample Config. There is no user interface for setting the folder property, CRXDE should be used here.
 If no `dwreLibrary property can found during the replication of an asset the default library (configured at the OSGI service) is used as a fallback option.
