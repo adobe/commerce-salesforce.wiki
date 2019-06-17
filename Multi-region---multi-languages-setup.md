@@ -18,13 +18,12 @@ All AEM MSM rollout functions can be used to transfer content from the blueprint
 
 ## Mapping of AEM content to SFCC
 
-|                                   AEM                                  |   |                                      SFCC                                      |   |   |
-|:----------------------------------------------------------------------:|---|:------------------------------------------------------------------------------:|---|---|
-| Content Pages
-- page properties
-- parsys (rendered as Velocity markup) |   | Content Asset - content asset attributes - body attribute of the content asset |   |   |
-|                                                                        |   |                                                                                |   |   |
-|                                                                        |   |                                                                                |   |   |
+| AEM           | SFCC          |
+| :------------ |:------------- |
+| Content Pages (page properties & parsys) | Content Asset (content asset attributes & body attribute of the content asset) |
+| Content Slot Pages (page properties & page components based on content slot type) | Content Slots Configurations |
+| Template Pages | Velocity template scripts on WebDAV share|
+| Assets | Static assets on WebDAV share |
 
 ## Mapping of AEM site structure to SFCC
 There are two different approaches to mapping the AEM site structure for use within SFCC:
