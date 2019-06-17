@@ -1,6 +1,5 @@
 # Multi-library support for AEM Assets replication to SFCC
 
-## Use-case
 AEM Assets can push DAM assets to multiple SFCC libraries on WebDAV.
 
 ## Solution & Configuration
