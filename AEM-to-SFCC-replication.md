@@ -116,3 +116,5 @@ TransportHandler plugin to deliver content assets JSON data via OCAPI.
 TransportHandler plugin to associate content assets to selected content folders via OCAPI.
 ### TransportHandler Plugin for WebDAV
 TransportHandler plugin to deliver static assets, template files etc. to a WebDAV share.
+
+Depending on the SFCC instance this TransportHandler Plugin needs some extra configuration to work with SFCC 2FA for WebDAV and client certificates. The WebDAV client certificate must be imported into JVM keystore which must be configured of the DemandwareClientImpl config (see above). Additionally the certificate based WebDav endpoint must be set for this transport handler. See SFFC documentation for details.
