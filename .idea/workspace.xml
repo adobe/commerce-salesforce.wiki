@@ -2,23 +2,8 @@
 <project version="4">
   <component name="ChangeListManager">
     <list default="true" id="0afe7870-f236-4b54-82cb-33b7471d8e7d" name="Default Changelist" comment="">
-      <change beforePath="$PROJECT_DIR$/01_introduction.md" beforeDir="false" afterPath="$PROJECT_DIR$/1. Introduction.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/02-aem-to-sfcc-replication.md" beforeDir="false" afterPath="$PROJECT_DIR$/2. AEM to SFCC Replication.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/03-content-slot-configuration-support-with-AEM.md" beforeDir="false" afterPath="$PROJECT_DIR$/3. Content Slot Configuration Support with AEM.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/04-00-configuration.md" beforeDir="false" afterPath="$PROJECT_DIR$/4.1 Configuration.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/04-01-basic-setup-and-configuration.md" beforeDir="false" afterPath="$PROJECT_DIR$/4.1 Basic Setup and Configuration.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/04-02-content-mapping.md" beforeDir="false" afterPath="$PROJECT_DIR$/4.2 Content Mapping.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/04-03-users-and-permissions.md" beforeDir="false" afterPath="$PROJECT_DIR$/4.3 Users and Permissions.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/05-01-sfcc-ready-components.md" beforeDir="false" afterPath="$PROJECT_DIR$/5.1 SFCC-ready Components.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/05-02-modules-overview.md" beforeDir="false" afterPath="$PROJECT_DIR$/5.2 Modules Overview.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/06-sfcc-content-preview.md" beforeDir="false" afterPath="$PROJECT_DIR$/6. SFCC Content Preview.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/07-pim.md" beforeDir="false" afterPath="$PROJECT_DIR$/7. PIM.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/10-00-complex-setups.md" beforeDir="false" afterPath="$PROJECT_DIR$/8. Complex Setups.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/10-01-multi-library-support-for-assets.md" beforeDir="false" afterPath="$PROJECT_DIR$/8.1 Multi-Library Support for Assets.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/10-02-multi-region-and-languages-setup.md" beforeDir="false" afterPath="$PROJECT_DIR$/8.2 Multiple Regions and Languages.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/10-03-multi-instance-support.md" beforeDir="false" afterPath="$PROJECT_DIR$/8.3 Multiple Instance.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/98-troubleshooting.md" beforeDir="false" afterPath="$PROJECT_DIR$/9.1 Troubleshooting.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/99-known-issues.md" beforeDir="false" afterPath="$PROJECT_DIR$/9.2 Known Issues.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/1. Introduction.md" beforeDir="false" afterPath="$PROJECT_DIR$/1. Introduction.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/2. AEM to SFCC Replication.md" beforeDir="false" afterPath="$PROJECT_DIR$/2.-AEM-to-SFCC-Replication.md" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Home.md" beforeDir="false" afterPath="$PROJECT_DIR$/Home.md" afterDir="false" />
     </list>
     <option name="EXCLUDED_CONVERTED_TO_IGNORED" value="true" />
@@ -37,38 +22,18 @@
       </usages-collector>
       <usages-collector id="statistics.file.extensions.open">
         <counts>
-          <entry key="md" value="18" />
+          <entry key="md" value="20" />
         </counts>
       </usages-collector>
       <usages-collector id="statistics.file.types.open">
         <counts>
-          <entry key="Markdown" value="18" />
+          <entry key="Markdown" value="20" />
         </counts>
       </usages-collector>
     </session>
   </component>
   <component name="FileEditorManager">
     <leaf>
-      <file pinned="false" current-in-tab="false">
-        <entry file="file://$PROJECT_DIR$/5.1 SFCC-ready Components.md">
-          <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
-            <state split_layout="SPLIT">
-              <first_editor />
-              <second_editor />
-            </state>
-          </provider>
-        </entry>
-      </file>
-      <file pinned="false" current-in-tab="false">
-        <entry file="file://$PROJECT_DIR$/5.2 Modules Overview.md">
-          <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
-            <state split_layout="SPLIT">
-              <first_editor />
-              <second_editor />
-            </state>
-          </provider>
-        </entry>
-      </file>
       <file pinned="false" current-in-tab="false">
         <entry file="file://$PROJECT_DIR$/6. SFCC Content Preview.md">
           <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
@@ -129,11 +94,31 @@
           </provider>
         </entry>
       </file>
-      <file pinned="false" current-in-tab="true">
+      <file pinned="false" current-in-tab="false">
         <entry file="file://$PROJECT_DIR$/9.1 Troubleshooting.md">
           <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
             <state split_layout="SPLIT">
               <first_editor />
+              <second_editor />
+            </state>
+          </provider>
+        </entry>
+      </file>
+      <file pinned="false" current-in-tab="true">
+        <entry file="file://$PROJECT_DIR$/2.-AEM-to-SFCC-Replication.md">
+          <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
+            <state split_layout="SPLIT">
+              <first_editor />
+              <second_editor />
+            </state>
+          </provider>
+        </entry>
+      </file>
+      <file pinned="false" current-in-tab="false">
+        <entry file="file://$PROJECT_DIR$/Home.md">
+          <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
+            <state split_layout="SPLIT">
+              <first_editor relative-caret-position="-466" />
               <second_editor />
             </state>
           </provider>
@@ -215,12 +200,12 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1568273970647</updated>
-      <workItem from="1568273972964" duration="571000" />
+      <workItem from="1568273972964" duration="814000" />
     </task>
     <servers />
   </component>
   <component name="TimeTrackingManager">
-    <option name="totallyTimeSpent" value="571000" />
+    <option name="totallyTimeSpent" value="814000" />
   </component>
   <component name="ToolWindowManager">
     <frame x="96" y="72" width="1787" height="983" extended-state="0" />
@@ -261,26 +246,10 @@
     <option name="myLimit" value="2678400000" />
   </component>
   <component name="editorHistoryManager">
-    <entry file="file://$PROJECT_DIR$/Home.md">
-      <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
-        <state split_layout="SPLIT">
-          <first_editor relative-caret-position="-328" />
-          <second_editor />
-        </state>
-      </provider>
-    </entry>
     <entry file="file://$PROJECT_DIR$/1. Introduction.md">
       <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
         <state split_layout="SPLIT">
           <first_editor relative-caret-position="-87" />
-          <second_editor />
-        </state>
-      </provider>
-    </entry>
-    <entry file="file://$PROJECT_DIR$/2. AEM to SFCC Replication.md">
-      <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
-        <state split_layout="SPLIT">
-          <first_editor />
           <second_editor />
         </state>
       </provider>
@@ -398,6 +367,22 @@
       </provider>
     </entry>
     <entry file="file://$PROJECT_DIR$/9.1 Troubleshooting.md">
+      <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
+        <state split_layout="SPLIT">
+          <first_editor />
+          <second_editor />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/Home.md">
+      <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
+        <state split_layout="SPLIT">
+          <first_editor relative-caret-position="-466" />
+          <second_editor />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/2.-AEM-to-SFCC-Replication.md">
       <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
         <state split_layout="SPLIT">
           <first_editor />

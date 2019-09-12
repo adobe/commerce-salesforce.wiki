@@ -38,7 +38,7 @@ The [Introduction](1. Introduction.md) gives a brief  overview over the architec
 
 ## Replication Details
 
-[AEM to SFCC Replication](2. AEM to SFCC Replication.md) goes deeper into the mechanics of the replication
+[AEM to SFCC Replication](2.-AEM-to-SFCC-Replication.md) goes deeper into the mechanics of the replication
 
 ## Configuration
 The Configuration chapter helps you configure your connector setup. There are several sub-chapters dealing with
