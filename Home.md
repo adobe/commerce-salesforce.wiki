@@ -20,9 +20,9 @@ The first major contribution to the Open Source version however had to break wit
 
 - The 1.0 version was delivered by Adobe as part of AEM. Thus, some of the code was deployed inot "/libs". Being an Open Source project now where everyone can contribute, we decided to move all content to "/apps". 
 
-- In 1.0 code and configuration where closely coupled. That made it difficult to update the code when fixes where provided. We moved the configuration into separate packages as explained in [Modules Overview](5.2 Modules Overview.md)
+- In 1.0 code and configuration where closely coupled. That made it difficult to update the code when fixes where provided. We moved the configuration into separate packages as explained in [Modules Overview](5.2 Modules Overview)
 
-- A major driver for the 2.0 version was to introduce the capability to attach more than one SFCC instance to a single AEM system. This required some re-arranging of the OSGi configurations. [Multi Instance Support](8.3 Multiple Instance.md) provides more details.
+- A major driver for the 2.0 version was to introduce the capability to attach more than one SFCC instance to a single AEM system. This required some re-arranging of the OSGi configurations. [Multi Instance Support](8.3 Multiple Instance) provides more details.
 
 Thus said, please take some time to understand the new layout and reserve enough time when you plan to migrate from 1.x to 2.x.
 
@@ -34,7 +34,7 @@ This documentation is organized as follows.
 
 ## Introduction
 
-The [Introduction](1. Introduction.md) gives a brief  overview over the architecture of the integration so you can more easily follow along the following chapters.
+The [Introduction](1. Introduction) gives a brief  overview over the architecture of the integration so you can more easily follow along the following chapters.
 
 ## Replication Details
 
@@ -43,41 +43,41 @@ The [Introduction](1. Introduction.md) gives a brief  overview over the architec
 ## Configuration
 The Configuration chapter helps you configure your connector setup. There are several sub-chapters dealing with
 
-- [Service Configuration](4.1 Configuration.md)
-- [Basic Setup Steps](4.1 Basic Setup and Configuration.md)
-- [Prepare the content tree](4.2 Content Mapping.md)
-- [Set up users and ACLs](4.3 Users and Permissions.md)
+- [Service Configuration](4.1 Configuration)
+- [Basic Setup Steps](4.1 Basic Setup and Configuration)
+- [Prepare the content tree](4.2 Content Mapping)
+- [Set up users and ACLs](4.3 Users and Permissions)
 
 
 ## Codebase
 
 You probably have requirements you need to implement yourself. We try to give a quick overview over the Codebase:
 
-- [Demandware ready components](5.1 SFCC-ready Components.md) work a bit differently from traditional AEM components. Find out how to implement your own components.
+- [Demandware ready components](5.1 SFCC-ready Components) work a bit differently from traditional AEM components. Find out how to implement your own components.
 
-- [Modules, Bundles and Build](5.2 Modules Overview.md): Learn how to build the connector and what modules are in the project
+- [Modules, Bundles and Build](5.2 Modules Overview): Learn how to build the connector and what modules are in the project
 
 
 ## Preview Content
 
-[Previewing Content](6. SFCC Content Preview.md) in AEM in the context of an SFCC page can be a bit tricky. Learn how it is supposed to work.
+[Previewing Content](6. SFCC Content Preview) in AEM in the context of an SFCC page can be a bit tricky. Learn how it is supposed to work.
 
 ## PIM
 
-The connector also has an import facility to import product related data from SFCC into AEM. Most likely you want to use the images from your SFCC installation in AEM components. Visit the [PIM](7. PIM.md) section to learn more.
+The connector also has an import facility to import product related data from SFCC into AEM. Most likely you want to use the images from your SFCC installation in AEM components. Visit the [PIM](7. PIM) section to learn more.
 
 ## Advanced Setups
 
 When you understood the basics, we will sketch some examples or  more complex setups. As examples you will find ideas how to
 
-- set up AEM to synchronize to [Multiple Libraries for DAM](8.1 Multi-Library Support for Assets.md)
+- set up AEM to synchronize to [Multiple Libraries for DAM](8.1 Multi-Library Support for Assets)
 
-- set up a structure to use [Multiple Regions and Languages]( 8.2 Multiple Regions and Languages.md) in AEM with the Multi Site Manager and how that maps to Salesforce Commerce Cloud
+- set up a structure to use [Multiple Regions and Languages]( 8.2 Multiple Regions and Languages) in AEM with the Multi Site Manager and how that maps to Salesforce Commerce Cloud
 
-- Attach [Multiple Saleforce Instances](8.3 Multiple Instance.md) to a single AEM instance. This might come in handy, when you are operating a global business with SFCC servers distributed all over the world.
+- Attach [Multiple Saleforce Instances](8.3 Multiple Instance) to a single AEM instance. This might come in handy, when you are operating a global business with SFCC servers distributed all over the world.
 
 ## Known Issues
 
-We compiled a [Trouble shooting guide](9.1 Troubleshooting.md) to help you finding issues in your setup.
+We compiled a [Trouble shooting guide](9.1 Troubleshooting) to help you finding issues in your setup.
 
-And there are a few [known issues and limitations](9.2 Known Issues.md) you should know about, too. 
+And there are a few [known issues and limitations](9.2 Known Issues) you should know about, too. 
