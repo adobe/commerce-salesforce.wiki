@@ -64,7 +64,7 @@ You probably have requirements you need to implement yourself. We try to give a 
 
 ## PIM
 
-The connector also has an import facility to import product related data from SFCC into AEM. Most likely you want to use the images from your SFCC installation in AEM components. Visit the [PIM](7. PIM) section to learn more.
+The connector also has an import facility to import product related data from SFCC into AEM. Most likely you want to use the images from your SFCC installation in AEM components. Visit the [PIM](7.-PIM) section to learn more.
 
 ## Advanced Setups
 
