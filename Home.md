@@ -46,7 +46,7 @@ The Configuration chapter helps you configure your connector setup. There are se
 - [Service Configuration](4.1-Configuration)
 - [Basic Setup Steps](4.1-Basic-Setup-and-Configuration)
 - [Prepare the content tree](4.2-Content-Mapping)
-- [Set up users and ACLs](4.3 Users-and-Permissions)
+- [Set up users and ACLs](4.3-Users-and-Permissions)
 
 
 ## Codebase
